@@ -41,4 +41,4 @@ function App() {
   )
 }
 
-export default juegos;
+export default App;

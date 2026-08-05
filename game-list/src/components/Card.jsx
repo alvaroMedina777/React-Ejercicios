@@ -11,3 +11,5 @@ function Card ({ juegos, mostrarDescripcion, toggleDescripcion}) {
         </div>
     );
 }
+
+export default Card;

@@ -30,3 +30,5 @@ const juegos = [
     imagen: "https://upload.wikimedia.org/wikipedia/en/0/09/Fortnite_cover.jpg"
   }
 ];
+
+export default juegos;
