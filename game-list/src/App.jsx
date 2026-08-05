@@ -24,7 +24,7 @@ function App() {
 
   return (
     <div className='app'>
-      <h1>Galeria</h1>
+      <h1>Juegos</h1>
 
       <Card 
         juegos = {juegoActual}
@@ -35,7 +35,7 @@ function App() {
       <div className='Botones'>
         <button onClick={atras}>{"< Atras"}</button>
         <span> {indice + 1} / {juegos.length}</span>
-        <button onClick={adelante}> {"Adelante >"}</button>
+        <button onClick={adelante}> {"Adelante >"} </button>
       </div>
     </div>
   )

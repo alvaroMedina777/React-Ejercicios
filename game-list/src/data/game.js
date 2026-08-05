@@ -3,13 +3,13 @@ const juegos = [
     id: 1,
     titulo: "The Legend of Zelda: Breath of the Wild",
     descripcion: "Un juego de aventura y exploración en un mundo abierto lleno de misterios y desafíos.",
-    imagen: "https://upload.wikimedia.org/wikipedia/en/0/0b/The_Legend_of_Zelda_Breath_of_the_Wild.jpg"
+    imagen: "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/t/the-legend-of-zelda-breath-of-the-wild-switch/hero" // nueva imagen
   },
   {
     id: 2,
     titulo: "Minecraft",
     descripcion: "Un sandbox creativo donde puedes construir, explorar y sobrevivir en mundos generados aleatoriamente.",
-    imagen: "https://upload.wikimedia.org/wikipedia/en/5/51/Minecraft_cover.png"
+    imagen: "https://www.minecraft.net/content/dam/minecraft/pmp/minecraft-pmp-hero.jpg" // nueva imagen
   },
   {
     id: 3,
@@ -27,8 +27,9 @@ const juegos = [
     id: 5,
     titulo: "Fortnite",
     descripcion: "Un battle royale multijugador con construcción, acción rápida y eventos en vivo dentro del juego.",
-    imagen: "https://upload.wikimedia.org/wikipedia/en/0/09/Fortnite_cover.jpg"
+    imagen: "https://cdn2.unrealengine.com/fortnite-battle-royale-hero-1920x1080-1920x1080-27f3f6f9f0b3.jpg" // nueva imagen
   }
 ];
+
 
 export default juegos;
